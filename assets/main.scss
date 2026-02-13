@@ -1,0 +1,77 @@
+---
+---
+
+@import "minima";
+
+:root {
+  --page-bg: #f5f7fa;
+  --paper: #ffffff;
+  --text: #1a2330;
+  --muted: #5f6b7a;
+  --line: #d7dee8;
+  --link: #0f4c81;
+}
+
+body {
+  color: var(--text);
+  background:
+    radial-gradient(circle at 0% 0%, #e9f1f9 0, transparent 40%),
+    radial-gradient(circle at 100% 0%, #eff4f8 0, transparent 35%),
+    var(--page-bg);
+  line-height: 1.7;
+}
+
+.wrapper {
+  max-width: 920px;
+}
+
+.site-header {
+  border-top: 0;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(4px);
+}
+
+.site-title {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.site-nav .page-link {
+  color: var(--text);
+}
+
+.page-content {
+  padding: 36px 0;
+}
+
+.home,
+.post,
+.page-content > .wrapper > .page-content {
+  background: var(--paper);
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.post-list > li {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.post-meta {
+  color: var(--muted);
+}
+
+.post-title,
+h1,
+h2,
+h3 {
+  letter-spacing: -0.01em;
+}

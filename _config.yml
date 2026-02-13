@@ -1,8 +1,25 @@
 title: Rashit Galeev
 description: Engineering notes, projects, and posts.
 url: "https://rashitgv.github.io"
+lang: en
+timezone: Europe/Amsterdam
+
+permalink: /:categories/:year/:month/:day/:title/
+show_excerpts: true
+
+header_pages:
+  - about.md
+  - archive.md
 
 theme: minima
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Rashit Galeev
 
 plugins:
   - jekyll-seo-tag
