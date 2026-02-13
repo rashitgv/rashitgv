@@ -1,0 +1,10 @@
+title: Rashit Galeev
+description: Engineering notes, projects, and posts.
+url: "https://rashitgv.github.io"
+
+theme: minima
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
